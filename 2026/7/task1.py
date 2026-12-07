@@ -11,7 +11,7 @@ def main():
 
     cords = {}
 
-    for i in range(len(names)):
+    for i in range(len(names) * 6):
         for n in names:
             if n in cords:
                 continue
@@ -36,7 +36,6 @@ def main():
 
                 n1_x, n1_y = cords[n1]
                 n2_x, n2_y = cords[n2]
-                print(n1, n2, (n1_x, n1_y), (n2_x, n2_y))
 
                 minx = min(n1_x, n2_x)
                 maxx = max(n1_x, n2_x)
@@ -48,7 +47,10 @@ def main():
 
                 cords[n] = (x, y)
 
+    print(len(names))
+    print(len(cords))
     print(cords["SHOVEL"])
+    print(cords["X"])
 
 
 main()
